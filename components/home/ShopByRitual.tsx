@@ -80,23 +80,23 @@ export default function ShopByRitual() {
             <div className="mb-5 flex items-center gap-3">
               <span className="h-px w-10 bg-[#C57E7A]" />
 
-              <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
+              <span className="font-body text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
                 Find your rhythm
               </span>
             </div>
 
-            <h2 className="font-serif text-4xl leading-[1.1] tracking-tight sm:text-5xl md:text-6xl">
+            <h2 className="font-heading text-4xl leading-[1.1] tracking-tight sm:text-5xl md:text-6xl">
               Shop by{" "}
               <span className="italic text-[#8C514B]">ritual.</span>
             </h2>
 
-            <p className="mt-5 max-w-lg text-sm leading-7 text-[#665D50] md:text-base">
+            <p className="mt-5 max-w-lg font-body text-sm leading-7 text-[#665D50] md:text-base">
               Everyday traditions, thoughtfully brought into modern life.
               Find the ritual that feels right for you.
             </p>
           </div>
 
-          <p className="max-w-[220px] border-l border-[#C57E7A]/60 pl-4 text-xs leading-6 text-[#766B5D]">
+          <p className="max-w-[220px] border-l border-[#C57E7A]/60 pl-4 font-body text-xs leading-6 text-[#766B5D]">
             Rooted in tradition.
             <br />
             Made for the way you live today.
@@ -133,7 +133,7 @@ export default function ShopByRitual() {
 
                   {/* Image details */}
                   <div className="absolute inset-x-5 top-5 flex items-start justify-between">
-                    <span className="text-[10px] tracking-[0.2em] text-white drop-shadow-md">
+                    <span className="font-body text-[10px] tracking-[0.2em] text-white drop-shadow-md">
                       {ritual.number}
                     </span>
 
@@ -150,20 +150,20 @@ export default function ShopByRitual() {
 
                 {/* Card content */}
                 <div className="flex flex-1 flex-col p-5 md:p-6">
-                  <span className="mb-3 text-[9px] font-medium tracking-[0.2em] text-[#9A796D]">
+                  <span className="font-body mb-3 text-[9px] font-medium tracking-[0.2em] text-[#9A796D]">
                     {ritual.accent}
                   </span>
 
-                  <h3 className="font-serif text-2xl text-[#2B2623] md:text-[27px]">
+                  <h3 className="font-subheading text-2xl text-[#2B2623] md:text-[27px]">
                     {ritual.title}
                   </h3>
 
-                  <p className="mt-3 text-xs leading-6 text-[#766B5D]">
+                  <p className="mt-3 font-body text-xs leading-6 text-[#766B5D]">
                     {ritual.description}
                   </p>
 
                   <div className="mt-auto flex items-center justify-between border-t border-[#2B2623]/15 pt-4">
-                    <span className="text-[9px] font-medium uppercase tracking-[0.18em] text-[#8C514B]">
+                    <span className="font-body text-[9px] font-medium uppercase tracking-[0.18em] text-[#8C514B]">
                       Explore ritual
                     </span>
 
@@ -181,7 +181,7 @@ export default function ShopByRitual() {
         <div className="mt-12 flex items-center justify-center gap-4 md:mt-14">
           <span className="h-px flex-1 bg-[#2B2623]/15" />
 
-          <p className="text-center font-serif text-sm italic text-[#8C514B] md:text-base">
+          <p className="text-center font-subheading text-sm italic text-[#8C514B] md:text-base">
             A ritual for every part of your day.
           </p>
 

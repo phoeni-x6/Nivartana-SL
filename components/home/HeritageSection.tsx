@@ -63,19 +63,19 @@ export default function HeritageSection() {
           <div>
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-10 bg-[#C57E7A]" />
-              <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#D49A91]">
+              <span className="font-body text-[10px] font-medium uppercase tracking-[0.3em] text-[#D49A91]">
                 Hela Wedakama · Our Heritage · Ravana’s Lanka
               </span>
             </div>
 
-            <h2 className="max-w-2xl font-serif text-4xl leading-[1.15] tracking-tight sm:text-5xl md:text-6xl">
+            <h2 className="max-w-2xl font-heading text-4xl leading-[1.15] tracking-tight sm:text-5xl md:text-6xl">
               Long before Ayurveda had a name on this island, there was{" "}
               <span className="italic text-[#D49A91]">
                 Hela Wedakama.
               </span>
             </h2>
 
-            <p className="mt-7 max-w-xl text-sm leading-8 text-[#E4D9C2] md:text-base">
+            <p className="mt-7 max-w-xl font-body text-sm leading-8 text-[#E4D9C2] md:text-base">
               From the sage Pulasthi and King Ravana, the healer king of Lanka,
               to King Buddhadasa, our father of surgery, and the stone
               medicinal trough of Mihintale, evidence of an ancient hospital
@@ -89,22 +89,22 @@ export default function HeritageSection() {
                   key={item.number}
                   className="group grid grid-cols-[42px_1fr] gap-4 border-b border-[#FEF8DB]/20 py-5 transition-colors duration-300 hover:bg-[#FEF8DB]/5 sm:grid-cols-[50px_1fr]"
                 >
-                  <span className="pt-1 text-xs tracking-[0.15em] text-[#D49A91]">
+                  <span className="pt-1 font-body text-xs tracking-[0.15em] text-[#D49A91]">
                     {item.number}
                   </span>
 
                   <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
                     <div>
-                      <span className="text-[9px] font-medium uppercase tracking-[0.2em] text-[#C57E7A]">
+                      <span className="font-body text-[9px] font-medium uppercase tracking-[0.2em] text-[#C57E7A]">
                         {item.period}
                       </span>
 
-                      <h3 className="mt-1 font-serif text-xl text-[#FEF8DB] sm:text-2xl">
+                      <h3 className="mt-1 font-subheading text-xl text-[#FEF8DB] sm:text-2xl">
                         {item.title}
                       </h3>
                     </div>
 
-                    <p className="max-w-[210px] text-xs leading-5 text-[#BEB19A] sm:text-right">
+                    <p className="max-w-[210px] font-body text-xs leading-5 text-[#BEB19A] sm:text-right">
                       {item.description}
                     </p>
                   </div>
@@ -117,7 +117,7 @@ export default function HeritageSection() {
               href={heritageLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="group mt-9 inline-flex min-h-12 items-center gap-10 bg-[#C57E7A] px-6 py-3 text-[10px] font-medium uppercase tracking-[0.18em] text-[#2B2623] transition-colors duration-300 hover:bg-[#FEF8DB]"
+              className="group mt-9 inline-flex min-h-12 items-center gap-10 bg-[#C57E7A] px-6 py-3 font-body text-[10px] font-medium uppercase tracking-[0.18em] text-[#2B2623] transition-colors duration-300 hover:bg-[#FEF8DB]"
             >
               Discover Hela Wedakama
 
@@ -127,7 +127,7 @@ export default function HeritageSection() {
               />
             </Link>
 
-            <p className="mt-4 text-[10px] tracking-[0.15em] text-[#BEB19A]">
+            <p className="mt-4 font-body text-[10px] tracking-[0.15em] text-[#BEB19A]">
               The story of King Ravana
             </p>
           </div>
@@ -149,11 +149,11 @@ export default function HeritageSection() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#2B2623]/80 via-transparent to-[#2B2623]/10" />
 
               <div className="absolute inset-x-0 bottom-0 p-7 sm:p-9">
-                <span className="text-[9px] uppercase tracking-[0.3em] text-[#D49A91]">
+                <span className="font-body text-[9px] uppercase tracking-[0.3em] text-[#D49A91]">
                   A legacy through time
                 </span>
 
-                <h3 className="mt-3 max-w-sm font-serif text-3xl leading-tight text-[#FEF8DB] sm:text-4xl">
+                <h3 className="mt-3 max-w-sm font-subheading text-3xl leading-tight text-[#FEF8DB] sm:text-4xl">
                   The wisdom of an ancient island.
                 </h3>
               </div>
@@ -170,7 +170,7 @@ export default function HeritageSection() {
         <div className="mt-20 flex items-center gap-5">
           <span className="h-px flex-1 bg-[#FEF8DB]/20" />
 
-          <p className="text-center font-serif text-sm italic text-[#D49A91] md:text-base">
+          <p className="text-center font-subheading text-sm italic text-[#D49A91] md:text-base">
             An island. An inheritance. A living tradition.
           </p>
 

@@ -40,19 +40,19 @@ export default function DoshaBalance() {
           <div className="relative z-10">
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-10 bg-[#C57E7A]" />
-              <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
+              <span className="font-body text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
                 Discover your nature
               </span>
             </div>
 
-            <h2 className="max-w-xl font-serif text-4xl leading-[1.13] tracking-tight sm:text-5xl md:text-6xl">
+            <h2 className="max-w-xl font-heading text-4xl leading-[1.13] tracking-tight sm:text-5xl md:text-6xl">
               True longevity is found in{" "}
               <span className="italic text-[#8C514B]">
                 balance.
               </span>
             </h2>
 
-            <p className="mt-7 max-w-lg text-sm leading-8 text-[#665D50] md:text-base">
+            <p className="mt-7 max-w-lg font-body text-sm leading-8 text-[#665D50] md:text-base">
               True longevity is when your mind, body and soul are in balance.
               Every one of us is born with our own balance of Vata, Pitta and
               Kapha. Discover yours in three quiet minutes.
@@ -78,15 +78,15 @@ export default function DoshaBalance() {
                       style={{ color: dosha.color }}
                     />
 
-                    <h3 className="mt-3 font-serif text-xl md:text-2xl">
+                    <h3 className="mt-3 font-subheading text-xl md:text-2xl">
                       {dosha.name}
                     </h3>
 
-                    <p className="mt-1 text-[9px] uppercase tracking-[0.12em] text-[#8C514B] md:text-[10px]">
+                    <p className="mt-1 font-body text-[9px] uppercase tracking-[0.12em] text-[#8C514B] md:text-[10px]">
                       {dosha.element}
                     </p>
 
-                    <p className="mt-2 hidden text-xs leading-5 text-[#766B5D] sm:block">
+                    <p className="mt-2 hidden font-body text-xs leading-5 text-[#766B5D] sm:block">
                       {dosha.description}
                     </p>
                   </div>
@@ -100,7 +100,7 @@ export default function DoshaBalance() {
                 href="https://c99313b1-4c42-496a-b42a-490e0086a939.frame.claudeusercontent.com/appifact/DoshaTest.dc.html"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex min-h-12 items-center justify-between gap-8 bg-[#542020] px-6 py-3 text-[10px] font-medium uppercase tracking-[0.18em] text-[#FEF8DB] transition-colors duration-300 hover:bg-[#8C514B]"
+                className="group inline-flex min-h-12 items-center justify-between gap-8 bg-[#542020] px-6 py-3 font-body text-[10px] font-medium uppercase tracking-[0.18em] text-[#FEF8DB] transition-colors duration-300 hover:bg-[#8C514B]"
               >
                 Take the dosha test
                 <FiArrowUpRight
@@ -113,7 +113,7 @@ export default function DoshaBalance() {
                 href="https://c99313b1-4c42-496a-b42a-490e0086a939.frame.claudeusercontent.com/appifact/BodyType.dc.html"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex min-h-12 items-center justify-between gap-8 border border-[#2B2623]/25 px-6 py-3 text-[10px] font-medium uppercase tracking-[0.18em] text-[#2B2623] transition-all duration-300 hover:border-[#C57E7A] hover:text-[#8C514B]"
+                className="group inline-flex min-h-12 items-center justify-between gap-8 border border-[#2B2623]/25 px-6 py-3 font-body text-[10px] font-medium uppercase tracking-[0.18em] text-[#2B2623] transition-all duration-300 hover:border-[#C57E7A] hover:text-[#8C514B]"
               >
                 Understand your nature
                 <FiArrowUpRight
@@ -123,14 +123,13 @@ export default function DoshaBalance() {
               </Link>
             </div>
 
-            <p className="mt-5 text-[10px] tracking-[0.12em] text-[#8B806D]">
+            <p className="mt-5 font-body text-[10px] tracking-[0.12em] text-[#8B806D]">
               A little time for yourself. A deeper understanding of you.
             </p>
           </div>
 
           {/* Right artwork composition */}
           <div className="relative mx-auto w-full max-w-[570px]">
-            {/* Background artwork panel */}
             <div className="relative min-h-[390px] overflow-hidden bg-[#F1EBD8] sm:min-h-[500px]">
               <div className="absolute inset-0 bg-gradient-to-br from-[#C57E7A]/15 via-transparent to-[#45482D]/10" />
 
@@ -149,10 +148,10 @@ export default function DoshaBalance() {
 
               {/* Artwork caption */}
               <div className="absolute bottom-0 left-0 z-10 bg-[#2B2623] px-5 py-4 text-[#FEF8DB] sm:px-7">
-                <p className="text-[9px] uppercase tracking-[0.25em] text-[#D49A91]">
+                <p className="font-body text-[9px] uppercase tracking-[0.25em] text-[#D49A91]">
                   The wisdom of Ayurveda
                 </p>
-                <p className="mt-1 font-serif text-lg italic">
+                <p className="mt-1 font-subheading text-lg italic">
                   Your nature. Your balance.
                 </p>
               </div>
@@ -160,7 +159,7 @@ export default function DoshaBalance() {
 
             {/* Side label */}
             <div className="absolute -right-2 top-8 hidden -rotate-90 origin-right sm:block">
-              <span className="text-[9px] uppercase tracking-[0.35em] text-[#8C514B]">
+              <span className="font-body text-[9px] uppercase tracking-[0.35em] text-[#8C514B]">
                 Vata · Pitta · Kapha
               </span>
             </div>
@@ -170,7 +169,7 @@ export default function DoshaBalance() {
         {/* Closing line */}
         <div className="mt-16 flex items-center gap-5 md:mt-20">
           <span className="h-px flex-1 bg-[#2B2623]/15" />
-          <p className="font-serif text-sm italic text-[#8C514B] md:text-base">
+          <p className="font-subheading text-sm italic text-[#8C514B] md:text-base">
             Come home to your natural balance.
           </p>
           <span className="h-px flex-1 bg-[#2B2623]/15" />

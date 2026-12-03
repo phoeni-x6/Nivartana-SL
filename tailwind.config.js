@@ -1,4 +1,3 @@
-
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
@@ -13,7 +12,15 @@ module.exports = {
           olive: "#45482D",
           burgundy: "#542020",
           cream: "#FEF8DB",
+          warm: "#F1EBD8",
+          rose: "#8C514B",
+          mutedRose: "#C57E7A",
         },
+      },
+      fontFamily: {
+        heading: ["Alike", "serif"],
+        subheading: ["Alike", "serif"],
+        body: ["Roboto Slab", "serif"],
       },
     },
   },

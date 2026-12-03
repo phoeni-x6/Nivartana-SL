@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "Alike";
+  src: url("/fonts/alike/Alike-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Slab";
+  src: url("/fonts/roboto-slab/RobotoSlab-VariableFont_wght.ttf")
+    format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 @tailwind base;
 @tailwind components;
@@ -14,4 +30,20 @@ html {
 body {
   background-color: #2B2623;
   color: #FEF8DB;
+  font-family: "Roboto Slab", serif;
+}
+
+/* Main headings */
+.font-heading {
+  font-family: "Alike", serif;
+}
+
+/* Secondary headings and product names */
+.font-subheading {
+  font-family: "Alike", serif;
+}
+
+/* Paragraphs, navigation and general text */
+.font-body {
+  font-family: "Roboto Slab", serif;
 }

@@ -65,12 +65,12 @@ export default function OurStoryCommunity() {
           <div className="mb-12 max-w-2xl">
             <div className="mb-5 flex items-center gap-3">
               <span className="h-px w-10 bg-[#C57E7A]" />
-              <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
+              <span className="font-body text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
                 Our farmers
               </span>
             </div>
 
-            <h2 className="font-serif text-4xl leading-tight sm:text-5xl md:text-6xl">
+            <h2 className="font-heading text-4xl leading-tight sm:text-5xl md:text-6xl">
               Every herb has a name, a village and a{" "}
               <span className="italic text-[#8C514B]">
                 family behind it.
@@ -93,11 +93,11 @@ export default function OurStoryCommunity() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#2B2623]/65 via-transparent to-transparent" />
 
               <div className="absolute bottom-7 left-7 right-7 text-[#FEF8DB] md:bottom-9 md:left-9">
-                <span className="text-[9px] uppercase tracking-[0.25em] text-[#E5B1A8]">
+                <span className="font-body text-[9px] uppercase tracking-[0.25em] text-[#E5B1A8]">
                   Grown in Sri Lanka
                 </span>
 
-                <h3 className="mt-2 font-serif text-3xl md:text-4xl">
+                <h3 className="mt-2 font-subheading text-3xl md:text-4xl">
                   From their hands to yours.
                 </h3>
               </div>
@@ -109,32 +109,32 @@ export default function OurStoryCommunity() {
             {/* Farmer story */}
             <div className="flex flex-col justify-center py-3 lg:py-8">
               <div className="mb-8">
-                <span className="text-[9px] font-medium uppercase tracking-[0.25em] text-[#9A796D]">
+                <span className="font-body text-[9px] font-medium uppercase tracking-[0.25em] text-[#9A796D]">
                   A story from the soil
                 </span>
 
                 <div className="mt-5 border-l-2 border-[#C57E7A] pl-6">
-                  <p className="font-serif text-2xl italic leading-relaxed text-[#454034] md:text-3xl">
+                  <p className="font-subheading text-2xl italic leading-relaxed text-[#454034] md:text-3xl">
                     “Farmer&apos;s quote, in their own words.”
                   </p>
                 </div>
 
-                <p className="mt-6 text-xs leading-6 text-[#8B806D]">
+                <p className="mt-6 font-body text-xs leading-6 text-[#8B806D]">
                   Add the farmer&apos;s actual words here, preserving their
                   voice and story.
                 </p>
               </div>
 
               <div className="border-y border-[#2B2623]/15 py-5">
-                <span className="text-[9px] uppercase tracking-[0.2em] text-[#8C514B]">
+                <span className="font-body text-[9px] uppercase tracking-[0.2em] text-[#8C514B]">
                   Meet the grower
                 </span>
 
-                <h3 className="mt-2 font-serif text-2xl">
+                <h3 className="mt-2 font-subheading text-2xl">
                   [First name]
                 </h3>
 
-                <p className="mt-2 text-xs leading-6 text-[#766B5D]">
+                <p className="mt-2 font-body text-xs leading-6 text-[#766B5D]">
                   [Village], Sabaragamuwa · grows [herb]
                 </p>
               </div>
@@ -146,7 +146,7 @@ export default function OurStoryCommunity() {
                   className="mt-1 shrink-0 text-[#8C514B]"
                 />
 
-                <p className="max-w-sm text-sm leading-7 text-[#665D50]">
+                <p className="max-w-sm font-body text-sm leading-7 text-[#665D50]">
                   Grown by small farmers, packed with care in Ratnapura.
                 </p>
               </div>
@@ -155,7 +155,7 @@ export default function OurStoryCommunity() {
                 href={STORY_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group mt-8 inline-flex w-fit items-center gap-8 border-b border-[#8C514B] pb-3 text-[10px] font-medium uppercase tracking-[0.2em] text-[#8C514B] transition-colors hover:text-[#542020]"
+                className="group mt-8 inline-flex w-fit items-center gap-8 border-b border-[#8C514B] pb-3 font-body text-[10px] font-medium uppercase tracking-[0.2em] text-[#8C514B] transition-colors hover:text-[#542020]"
               >
                 From soil to pack
                 <FiArrowUpRight
@@ -197,12 +197,12 @@ export default function OurStoryCommunity() {
           <div>
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-10 bg-[#C57E7A]" />
-              <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#D49A91]">
+              <span className="font-body text-[10px] font-medium uppercase tracking-[0.3em] text-[#D49A91]">
                 The brand loved in Europe since 2021
               </span>
             </div>
 
-            <h2 className="max-w-2xl font-serif text-4xl leading-[1.15] sm:text-5xl md:text-6xl">
+            <h2 className="max-w-2xl font-heading text-4xl leading-[1.15] sm:text-5xl md:text-6xl">
               Started in Germany in 2021.
               <br />
               <span className="italic text-[#D49A91]">
@@ -210,7 +210,7 @@ export default function OurStoryCommunity() {
               </span>
             </h2>
 
-            <p className="mt-7 max-w-xl text-sm leading-8 text-[#D8CEB5] md:text-base">
+            <p className="mt-7 max-w-xl font-body text-sm leading-8 text-[#D8CEB5] md:text-base">
               Nivartana began with a simple wish: to bring back the plants,
               recipes and rituals of our ancestors, and share them with care.
               The brand loved in Europe now returns to the land it came from.
@@ -220,7 +220,7 @@ export default function OurStoryCommunity() {
               href={STORY_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="group mt-9 inline-flex items-center gap-8 bg-[#C57E7A] px-6 py-4 text-[10px] font-medium uppercase tracking-[0.18em] text-[#2B2623] transition-colors hover:bg-[#FEF8DB]"
+              className="group mt-9 inline-flex items-center gap-8 bg-[#C57E7A] px-6 py-4 font-body text-[10px] font-medium uppercase tracking-[0.18em] text-[#2B2623] transition-colors hover:bg-[#FEF8DB]"
             >
               Walk our story
               <FiArrowUpRight
@@ -233,29 +233,29 @@ export default function OurStoryCommunity() {
           {/* Journey timeline */}
           <div className="relative border-l border-[#C57E7A]/50 py-5 pl-8 md:pl-12">
             <div className="mb-16">
-              <span className="text-[10px] uppercase tracking-[0.25em] text-[#D49A91]">
+              <span className="font-body text-[10px] uppercase tracking-[0.25em] text-[#D49A91]">
                 The beginning
               </span>
 
-              <h3 className="mt-3 font-serif text-5xl md:text-6xl">
+              <h3 className="mt-3 font-heading text-5xl md:text-6xl">
                 2021
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-[#BEB19A]">
+              <p className="mt-3 font-body text-sm leading-6 text-[#BEB19A]">
                 Nivartana begins its journey in Germany.
               </p>
             </div>
 
             <div className="relative">
-              <span className="text-[10px] uppercase tracking-[0.25em] text-[#D49A91]">
+              <span className="font-body text-[10px] uppercase tracking-[0.25em] text-[#D49A91]">
                 The return
               </span>
 
-              <h3 className="mt-3 font-serif text-5xl text-[#D49A91] md:text-6xl">
+              <h3 className="mt-3 font-heading text-5xl text-[#D49A91] md:text-6xl">
                 2026
               </h3>
 
-              <p className="mt-3 text-sm leading-6 text-[#BEB19A]">
+              <p className="mt-3 font-body text-sm leading-6 text-[#BEB19A]">
                 Bringing the story back home to Sri Lanka.
               </p>
             </div>
@@ -286,12 +286,12 @@ export default function OurStoryCommunity() {
             <div>
               <div className="mb-5 flex items-center gap-3">
                 <span className="h-px w-10 bg-[#C57E7A]" />
-                <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
+                <span className="font-body text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
                   Podcast · Return to the Roots
                 </span>
               </div>
 
-              <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl">
+              <h2 className="font-heading text-4xl sm:text-5xl md:text-6xl">
                 Stories worth{" "}
                 <span className="italic text-[#8C514B]">listening to.</span>
               </h2>
@@ -323,7 +323,7 @@ export default function OurStoryCommunity() {
                   <FiPlay size={17} />
                 </span>
 
-                <span className="text-[9px] uppercase tracking-[0.2em]">
+                <span className="font-body text-[9px] uppercase tracking-[0.2em]">
                   Return to the Roots
                 </span>
               </div>
@@ -342,26 +342,26 @@ export default function OurStoryCommunity() {
               />
 
               <div className="relative">
-                <span className="text-[9px] font-medium uppercase tracking-[0.25em] text-[#8C514B]">
+                <span className="font-body text-[9px] font-medium uppercase tracking-[0.25em] text-[#8C514B]">
                   Latest episode
                 </span>
 
-                <h3 className="mt-5 max-w-lg font-serif text-3xl leading-tight md:text-4xl">
+                <h3 className="mt-5 max-w-lg font-subheading text-3xl leading-tight md:text-4xl">
                   [Latest episode title]
                 </h3>
 
-                <p className="mt-5 max-w-lg text-sm leading-7 text-[#766B5D]">
+                <p className="mt-5 max-w-lg font-body text-sm leading-7 text-[#766B5D]">
                   Gentle conversations about rituals, plants and the heritage
                   of Lanka.
                 </p>
 
                 <div className="mt-9 flex items-center justify-between border-t border-[#2B2623]/15 pt-5">
-                  <span className="flex items-center gap-2 text-xs text-[#8C514B]">
+                  <span className="flex items-center gap-2 font-body text-xs text-[#8C514B]">
                     <FiHeadphones size={16} />
                     [mm:ss]
                   </span>
 
-                  <span className="text-[9px] uppercase tracking-[0.2em] text-[#9A796D]">
+                  <span className="font-body text-[9px] uppercase tracking-[0.2em] text-[#9A796D]">
                     Episode details coming soon
                   </span>
                 </div>
@@ -399,10 +399,10 @@ export default function OurStoryCommunity() {
               />
 
               <div>
-                <h3 className="font-serif text-xl">
+                <h3 className="font-subheading text-xl">
                   The brand loved in Europe since 2021
                 </h3>
-                <p className="mt-2 text-xs leading-6 text-[#D8CEB5]">
+                <p className="mt-2 font-body text-xs leading-6 text-[#D8CEB5]">
                   A journey that brings our heritage back home.
                 </p>
               </div>
@@ -416,10 +416,10 @@ export default function OurStoryCommunity() {
               />
 
               <div>
-                <h3 className="font-serif text-xl">
+                <h3 className="font-subheading text-xl">
                   Packed in Sri Lanka
                 </h3>
-                <p className="mt-2 text-xs leading-6 text-[#D8CEB5]">
+                <p className="mt-2 font-body text-xs leading-6 text-[#D8CEB5]">
                   Packed with care in Ratnapura.
                 </p>
               </div>
@@ -433,10 +433,10 @@ export default function OurStoryCommunity() {
               />
 
               <div>
-                <h3 className="font-serif text-xl">
+                <h3 className="font-subheading text-xl">
                   From small farmers
                 </h3>
-                <p className="mt-2 text-xs leading-6 text-[#D8CEB5]">
+                <p className="mt-2 font-body text-xs leading-6 text-[#D8CEB5]">
                   Connected to the people who grow our herbs.
                 </p>
               </div>
@@ -445,15 +445,15 @@ export default function OurStoryCommunity() {
 
           <div className="mt-12 flex flex-col justify-between gap-6 border-t border-[#FEF8DB]/20 pt-8 md:flex-row md:items-center">
             <div>
-              <span className="text-[9px] uppercase tracking-[0.25em] text-[#D49A91]">
+              <span className="font-body text-[9px] uppercase tracking-[0.25em] text-[#D49A91]">
                 Find Nivartana
               </span>
 
-              <h3 className="mt-2 font-serif text-2xl md:text-3xl">
+              <h3 className="mt-2 font-subheading text-2xl md:text-3xl">
                 A little closer to home.
               </h3>
 
-              <p className="mt-2 text-xs leading-6 text-[#D8CEB5]">
+              <p className="mt-2 font-body text-xs leading-6 text-[#D8CEB5]">
                 Our store in Bentota & partner stores.
               </p>
             </div>
@@ -462,7 +462,7 @@ export default function OurStoryCommunity() {
               href={STORE_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex w-fit items-center gap-8 border border-[#FEF8DB]/40 px-6 py-4 text-[10px] font-medium uppercase tracking-[0.17em] transition-all hover:border-[#C57E7A] hover:bg-[#C57E7A] hover:text-[#2B2623]"
+              className="group inline-flex w-fit items-center gap-8 border border-[#FEF8DB]/40 px-6 py-4 font-body text-[10px] font-medium uppercase tracking-[0.17em] transition-all hover:border-[#C57E7A] hover:bg-[#C57E7A] hover:text-[#2B2623]"
             >
               Find our stores
               <FiArrowUpRight
@@ -495,19 +495,19 @@ export default function OurStoryCommunity() {
           <div className="mb-6 flex items-center justify-center gap-3">
             <span className="h-px w-10 bg-[#C57E7A]" />
 
-            <span className="text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
+            <span className="font-body text-[10px] font-medium uppercase tracking-[0.3em] text-[#8C514B]">
               Stay connected
             </span>
 
             <span className="h-px w-10 bg-[#C57E7A]" />
           </div>
 
-          <h2 className="font-serif text-4xl leading-tight sm:text-5xl md:text-6xl">
+          <h2 className="font-heading text-4xl leading-tight sm:text-5xl md:text-6xl">
             Rituals in your{" "}
             <span className="italic text-[#8C514B]">inbox.</span>
           </h2>
 
-          <p className="mx-auto mt-6 max-w-lg text-sm leading-7 text-[#766B5D]">
+          <p className="mx-auto mt-6 max-w-lg font-body text-sm leading-7 text-[#766B5D]">
             Recipes, plant stories and first news from Adya Rathna.
             A little inspiration from Sri Lanka, delivered with care.
           </p>
@@ -531,13 +531,13 @@ export default function OurStoryCommunity() {
                 }}
                 placeholder="Your e-mail address"
                 required
-                className="w-full bg-transparent text-sm text-[#2B2623] outline-none placeholder:text-[#9A8E7C]"
+                className="w-full bg-transparent font-body text-sm text-[#2B2623] outline-none placeholder:text-[#9A8E7C]"
               />
             </label>
 
             <button
               type="submit"
-              className="group inline-flex min-h-14 items-center justify-center gap-5 bg-[#542020] px-8 text-[10px] font-medium uppercase tracking-[0.2em] text-[#FEF8DB] transition-colors hover:bg-[#8C514B]"
+              className="group inline-flex min-h-14 items-center justify-center gap-5 bg-[#542020] px-8 font-body text-[10px] font-medium uppercase tracking-[0.2em] text-[#FEF8DB] transition-colors hover:bg-[#8C514B]"
             >
               Join us
               <FiArrowRight
@@ -550,13 +550,13 @@ export default function OurStoryCommunity() {
           {message && (
             <p
               role="status"
-              className="mt-4 text-xs leading-6 text-[#8C514B]"
+              className="mt-4 font-body text-xs leading-6 text-[#8C514B]"
             >
               {message}
             </p>
           )}
 
-          <p className="mt-5 text-[9px] tracking-[0.15em] text-[#9A8E7C]">
+          <p className="mt-5 font-body text-[9px] tracking-[0.15em] text-[#9A8E7C]">
             Thoughtful notes, occasional updates. No unnecessary noise.
           </p>
         </div>
