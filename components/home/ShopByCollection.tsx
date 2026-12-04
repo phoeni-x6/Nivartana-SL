@@ -146,7 +146,7 @@ function CollectionCard({
       rel="noopener noreferrer"
       className="group flex h-full flex-col overflow-hidden"
       style={{
-        backgroundColor: isSuperfoods ? "#BAD789" : "#F1EBD8",
+        backgroundColor: isSuperfoods ? "#F1EBD8" : "#F1EBD8",
       }}
     >
       <div className="relative aspect-[5/4] overflow-hidden">

@@ -148,9 +148,9 @@ export default function BrandIntroduction() {
 
             <Reveal direction="left" delay={120}>
               <h2 className="font-heading text-[clamp(4.5rem,10vw,9rem)] leading-[0.78] tracking-[-0.055em]">
-                Ayubo
+                Ayuboho
                 <span className="mt-3 block pl-[12%] italic text-[#8C514B]">
-                  howewa.
+                  wewa.
                 </span>
               </h2>
             </Reveal>

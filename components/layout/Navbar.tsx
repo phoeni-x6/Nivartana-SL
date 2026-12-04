@@ -20,11 +20,11 @@ export default function Navbar() {
   return (
     <header className="relative z-50 w-full">
       {/* Announcement Bar */}
-      <div className="bg-brand-olive px-4 py-3 text-center">
-        <p className="text-[10px] font-medium uppercase tracking-[0.16em] text-brand-cream sm:text-xs">
+      <div className="bg-brand-mutedRose px-4 py-3 text-center">
+        <p className="font-body text-[10px] font-medium uppercase tracking-[0.16em] text-brand-cream sm:text-xs">
           Nivartana comes home. With something new. With more to say.
           <span className="mx-2 text-brand-cream/50">·</span>
-          <span className="text-brand-cream/80">
+          <span className="text-brand-cream/90">
             The wisdom of our ancestors, in every pack
           </span>
         </p>
@@ -33,18 +33,17 @@ export default function Navbar() {
       {/* Main Navbar */}
       <nav className="border-b border-brand-cream/10 bg-brand-espresso">
         <div className="mx-auto flex min-h-[90px] max-w-[1440px] items-center justify-between px-5 py-4 sm:px-8 lg:px-12">
-
           {/* Brand Logo */}
           <Link
             href="/"
             className="group flex shrink-0 flex-col"
             onClick={() => setMenuOpen(false)}
           >
-            <span className="font-serif text-2xl font-semibold tracking-[0.22em] text-brand-cream transition-colors group-hover:text-brand-cream/80 sm:text-3xl">
+            <span className="font-heading text-2xl font-semibold tracking-[0.22em] text-brand-cream transition-colors group-hover:text-brand-cream/80 sm:text-3xl">
               NIVARTANA
             </span>
 
-            <span className="mt-1 text-[9px] uppercase tracking-[0.34em] text-brand-cream/60">
+            <span className="mt-1 font-body text-[9px] uppercase tracking-[0.34em] text-brand-cream/60">
               Back to the Roots
             </span>
           </Link>
@@ -55,7 +54,7 @@ export default function Navbar() {
               <Link
                 key={link.name}
                 href={link.href}
-                className="group relative whitespace-nowrap py-2 text-[11px] font-medium tracking-wide text-brand-cream/75 transition-colors duration-300 hover:text-brand-cream"
+                className="group relative whitespace-nowrap py-2 font-body text-[11px] font-medium tracking-wide text-brand-cream/75 transition-colors duration-300 hover:text-brand-cream"
               >
                 {link.name}
 
@@ -72,11 +71,7 @@ export default function Navbar() {
             aria-expanded={menuOpen}
             className="flex h-11 w-11 items-center justify-center border border-brand-cream/20 text-brand-cream transition-colors hover:bg-brand-olive xl:hidden"
           >
-            {menuOpen ? (
-              <FiX size={21} />
-            ) : (
-              <FiMenu size={21} />
-            )}
+            {menuOpen ? <FiX size={21} /> : <FiMenu size={21} />}
           </button>
         </div>
 
@@ -94,7 +89,7 @@ export default function Navbar() {
                 key={link.name}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="group flex items-center justify-between border-b border-brand-cream/10 py-4 text-sm text-brand-cream/80 transition-colors last:border-b-0 hover:text-brand-cream"
+                className="group flex items-center justify-between border-b border-brand-cream/10 py-4 font-body text-sm text-brand-cream/80 transition-colors last:border-b-0 hover:text-brand-cream"
               >
                 <span>
                   <span className="mr-4 text-[10px] text-brand-cream/35">
